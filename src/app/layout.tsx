@@ -67,7 +67,12 @@ const jsonLd = {
     addressRegion: "IN",
     addressCountry: "US",
   },
-  sameAs: [],
+  // The business's own profiles elsewhere: Google listing, Clutch, Facebook page.
+  sameAs: [
+    "https://www.google.com/maps?cid=6601475118070880466",
+    "https://clutch.co/profile/bryan-develops",
+    "https://www.facebook.com/BryanDevelops/",
+  ],
 };
 
 export default function RootLayout({

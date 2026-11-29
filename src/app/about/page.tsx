@@ -28,7 +28,10 @@ const jsonLd = {
   name: "Bryan Arambula",
   jobTitle: "Web Developer & Software Engineer",
   url: "https://bryandevelops.com/about",
-  sameAs: ["https://bryandevelops.com"],
+  sameAs: [
+    "https://bryandevelops.com",
+    "https://www.linkedin.com/in/bryan-arambula-823a86191/",
+  ],
   address: {
     "@type": "PostalAddress",
     addressLocality: "South Bend",

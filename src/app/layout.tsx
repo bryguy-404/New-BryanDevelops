@@ -30,6 +30,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     siteName: "Bryan Develops",
   },
+  // Bing Webmaster Tools ownership check. Removing this un-verifies the site.
+  verification: {
+    other: { "msvalidate.01": "A7738DCC44525FED9A7DFEE7E1AA38A9" },
+  },
 };
 
 const jsonLd = {

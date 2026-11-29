@@ -58,7 +58,7 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6">
-            <FadeIn delay={0} className="lg:col-span-3">
+            <FadeIn delay={0} className="lg:col-span-2">
             <div className="card-light p-8 h-full">
               <div className="icon-tile mb-6">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
@@ -79,7 +79,7 @@ export default function Home() {
             </div>
             </FadeIn>
 
-            <FadeIn delay={100} className="lg:col-span-3">
+            <FadeIn delay={100} className="lg:col-span-2">
             <div className="card-light p-8 h-full">
               <div className="icon-tile mb-6">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
@@ -93,6 +93,27 @@ export default function Home() {
                 className="inline-flex items-center gap-1.5 mt-5 text-sm font-semibold text-[#5000ff] hover:underline underline-offset-4"
               >
                 Custom software development
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 5l7 7-7 7" />
+                </svg>
+              </Link>
+            </div>
+            </FadeIn>
+
+            <FadeIn delay={200} className="lg:col-span-2">
+            <div className="card-light p-8 h-full">
+              <div className="icon-tile mb-6">
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path></svg>
+              </div>
+              <h3 className="text-xl font-bold text-neutral-900 mb-3">AI Automation</h3>
+              <p className="text-neutral-600 leading-relaxed">
+              AI assistants and automated workflows that answer customers, read forms and documents, and work with the software you already use.
+              </p>
+              <Link
+                href="/services/ai-automation"
+                className="inline-flex items-center gap-1.5 mt-5 text-sm font-semibold text-[#5000ff] hover:underline underline-offset-4"
+              >
+                AI automation &amp; integration
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 5l7 7-7 7" />
                 </svg>
@@ -124,7 +145,7 @@ export default function Home() {
             </div>
             </FadeIn>
 
-            <FadeIn delay={200} className="md:col-span-2 lg:col-span-2">
+            <FadeIn delay={200} className="lg:col-span-2">
             <div className="card-light p-8 h-full">
               <div className="icon-tile mb-6">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"></path></svg>

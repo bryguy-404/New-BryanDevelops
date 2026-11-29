@@ -27,7 +27,7 @@ export const aiFaqs = [
   {
     question: "Which AI models do you use?",
     answer:
-      "I work with the OpenAI and Anthropic (Claude) APIs and choose based on the task, the cost, and your data requirements. I build so the model can be changed later as better or cheaper options come out.",
+      "I'm not tied to one provider. Most of what I've built so far runs on the OpenAI and Anthropic (Claude) APIs, and I choose per project based on the task, the cost, and your data requirements. That can also mean Google's Gemini, an open-source model, or a model running on your own hardware when information shouldn't leave your business. I build so the model can be swapped later as better or cheaper options come out.",
   },
   {
     question: "Do I have to replace the software I use now?",

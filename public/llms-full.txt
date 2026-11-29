@@ -33,7 +33,7 @@ Key offerings:
 - System integrations
 
 ### AI Automation & Integration
-AI assistants and automated workflows built around a specific, repeated business task, with a person still in charge of the result. Bryan works with the OpenAI and Anthropic (Claude) APIs and connects AI to the software a business already uses. Projects start with one task, are tested on the client's real examples, and include review steps and a manual fallback.
+AI assistants and automated workflows built around a specific, repeated business task, with a person still in charge of the result. Bryan is not tied to one AI provider: most of his work so far uses the OpenAI and Anthropic (Claude) APIs, and a project can also use Google's Gemini, an open-source model, or a model running on the client's own hardware when information should not leave the business. He connects AI to the software a business already uses. Projects start with one task, are tested on the client's real examples, and include review steps and a manual fallback.
 
 URL: https://bryandevelops.com/services/ai-automation
 

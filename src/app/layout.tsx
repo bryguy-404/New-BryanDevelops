@@ -42,15 +42,22 @@ const jsonLd = {
   name: "Bryan Develops",
   url: "https://bryandevelops.com",
   description:
-    "Website design and custom software development for businesses in South Bend and nationwide.",
+    "Website design, custom software development, and AI automation for businesses in South Bend and nationwide.",
+  telephone: "+1-574-323-6945",
+  // Towns match the service area on the Google Business Profile.
   areaServed: [
-    { "@type": "City", name: "South Bend", containedInPlace: { "@type": "State", name: "Indiana" } },
+    ...["South Bend", "Mishawaka", "Granger", "Elkhart", "Goshen"].map((name) => ({
+      "@type": "City",
+      name,
+      containedInPlace: { "@type": "State", name: "Indiana" },
+    })),
     { "@type": "Country", name: "United States" },
   ],
   serviceType: [
     "Web Design",
     "Custom Software Development",
     "Web Development",
+    "AI Automation",
     "Branding",
   ],
   priceRange: "$$",

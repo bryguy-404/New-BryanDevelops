@@ -3,13 +3,13 @@ import ServicesPageContent from "@/components/ServicesPageContent";
 import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
-  "title": "Website & Software Services | Bryan Develops",
+  "title": "Web Design, Software & AI Services in South Bend | Bryan Develops",
   "description": "Compare website development, custom software, and AI automation from Bryan Arambula in South Bend. Explore platforms, integrations, and how to start a project.",
   "alternates": {
     "canonical": "https://bryandevelops.com/services"
   },
   "openGraph": {
-    "title": "Website & Software Services | Bryan Develops",
+    "title": "Web Design, Software & AI Services in South Bend | Bryan Develops",
     "description": "Compare website development, custom software, and AI automation from Bryan Arambula in South Bend. Explore platforms, integrations, and how to start a project.",
     "url": "https://bryandevelops.com/services",
     "type": "website"
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "Website & Software Services",
+  "name": "Web Design, Software & AI Services",
   "url": "https://bryandevelops.com/services",
   "about": {
     "@type": "ProfessionalService",

@@ -3,31 +3,30 @@ import WebDevPageContent from "@/components/WebDevPageContent";
 import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
-  title:
-    "Web Design & Development | Bryan Develops — Affordable Websites for Small Businesses",
+  title: "Web Design & Development in South Bend, IN | Bryan Develops",
   description:
-    "Affordable web design and development for small businesses. WordPress, Shopify, Squarespace, Wix, or custom-built. Training included. Serving Indiana and nationwide.",
+    "Affordable web design and development in South Bend for small businesses. WordPress, Shopify, Squarespace, Wix, or custom. Training included. Serving Michiana.",
   keywords: [
     "affordable web design",
     "web developer for small business",
-    "affordable web design Indiana",
+    "web design South Bend",
     "WordPress developer for hire",
     "Shopify developer",
     "Squarespace developer near me",
     "small business website design",
-    "website design Indiana",
-    "affordable website developer Indiana",
+    "website design South Bend",
+    "web developer South Bend Indiana",
     "web design near me",
     "e-commerce website design",
     "Wix developer",
     "website redesign services",
-    "cheap website design Indiana",
+    "South Bend website development",
     "web developer near me",
   ],
   openGraph: {
-    title: "Affordable Web Design & Development | Bryan Develops",
+    title: "Web Design & Development in South Bend | Bryan Develops",
     description:
-      "Custom websites on WordPress, Shopify, Squarespace, Wix, or built from scratch. Affordable web design for small businesses and beyond.",
+      "Custom websites on WordPress, Shopify, Squarespace, Wix, or built from scratch. Affordable web design for small businesses in South Bend and beyond.",
     type: "website",
   },
 };
@@ -37,7 +36,7 @@ const jsonLd = {
   "@type": "ProfessionalService",
   name: "Bryan Develops — Web Design & Development",
   description:
-    "Affordable web design and development for small businesses in Indiana and nationwide. WordPress, Shopify, Squarespace, Wix, and custom-coded websites with training included.",
+    "Affordable web design and development for small businesses in South Bend, Indiana and nationwide. WordPress, Shopify, Squarespace, Wix, and custom-coded websites with training included.",
   url: "https://bryandevelops.com/services/web-development",
   areaServed: [
     { "@type": "City", name: "South Bend", addressRegion: "IN" },

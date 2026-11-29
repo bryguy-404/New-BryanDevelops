@@ -262,7 +262,7 @@ export default function WebDevPageContent() {
         <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 py-32 sm:py-40">
           <FadeIn>
             <h1 className="text-indigo-600 text-sm font-semibold tracking-widest uppercase mb-4">
-              Web Design & Development — Indiana
+              Web Design & Development in South Bend, Indiana
             </h1>
             <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-neutral-900 tracking-tight leading-[1.1] max-w-4xl mb-6">
               A Website That Actually{" "}
@@ -271,7 +271,7 @@ export default function WebDevPageContent() {
               </span>
             </h2>
             <p className="text-neutral-500 text-lg sm:text-xl max-w-2xl mb-8 leading-relaxed">
-              Affordable, professional websites for small businesses in Indiana and beyond.
+              Affordable, professional websites for small businesses in South Bend and beyond.
               Built on the platform that fits your needs, designed to look great, and, best of all,{" "}
               <span className="text-neutral-800 font-medium">I teach you how to manage it yourself.</span>
             </p>
@@ -297,7 +297,7 @@ export default function WebDevPageContent() {
 
           <FadeIn delay={200}>
             <p className="mt-12 text-neutral-400 text-sm">
-              Based in Indiana. Serving businesses locally and nationwide.
+              Based in South Bend, Indiana. Serving businesses locally and nationwide.
             </p>
           </FadeIn>
         </div>
@@ -590,13 +590,13 @@ export default function WebDevPageContent() {
           <FadeIn>
             <div className="text-center max-w-2xl mx-auto">
               <p className="text-indigo-600 text-sm font-semibold tracking-widest uppercase mb-4">
-                Serving Indiana &amp; Beyond
+                Serving South Bend &amp; Beyond
               </p>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-neutral-900 tracking-tight mb-4">
                 Ready for a Website That Works?
               </h2>
               <p className="text-neutral-500 text-lg mb-8">
-                Whether you&apos;re in Indiana or anywhere in the country. Let&apos;s
+                Whether you&apos;re in South Bend or anywhere in the country. Let&apos;s
                 build a site that looks professional, works well on every device, and you can manage with confidence.
                 Free consultation, no strings attached.
               </p>

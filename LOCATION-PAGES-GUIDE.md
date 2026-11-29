@@ -19,6 +19,17 @@ before release. Do not restore that rewrite without a new scope decision.
 Detailed search-performance evidence, screenshots and release comparisons stay
 in the ignored local audit folder; they are not public source assets.
 
+### November 28, 2026 scope decision
+
+Bryan approved a narrower retarget of `/services/web-development`, based on
+Search Console data showing the page ranking around position 60 for statewide
+"Indiana" queries while the homepage carries the South Bend queries. The title,
+description, Open Graph text, structured-data description, H1 and four visible
+location lines now name South Bend instead of Indiana. The URL, page structure,
+remaining copy and the absence of a declared canonical are unchanged. The
+homepage's Web Design and App & Software cards gained links to the two service
+pages; the homepage title, heading and copy are otherwise unchanged.
+
 ## URL map
 
 Paths use the apex HTTPS domain. **Keep** preserves the existing page; **Improve**

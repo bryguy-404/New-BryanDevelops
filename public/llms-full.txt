@@ -61,13 +61,7 @@ Bryan also builds and publishes apps, including:
 ## Areas Served
 - Primary: South Bend, IN (headquarters)
 - Michiana area: Mishawaka, Elkhart, Granger, IN
-- South Bend, IN (business location; website and software details are on the main service pages)
-- Fort Wayne, IN (dedicated software and web development pages)
-- Warsaw, IN (dedicated software and web development pages)
-- Mishawaka, IN (dedicated software and web development pages)
-- LaPorte, IN (dedicated software and web development pages)
-- Goshen, IN (dedicated software and web development pages)
-- Niles, MI (dedicated software and web development pages)
+- Also serving Fort Wayne, Warsaw, LaPorte, and Goshen, IN, and Niles, MI
 - Remote clients nationwide
 
 ## Contact

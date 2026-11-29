@@ -1,4 +1,5 @@
 import type { CSSProperties } from "react";
+import Link from "next/link";
 import OperatorDisclosure from "@/components/OperatorDisclosure";
 import HeroSection from "@/components/HeroSection";
 import ProjectsSection from "@/components/ProjectsSection";
@@ -66,6 +67,15 @@ export default function Home() {
               <p className="text-neutral-600 leading-relaxed">
               Custom website design built to attract customers and convert visitors. Fast, mobile-friendly, and tailored to your brand, whether you're in South Bend or anywhere in the country.
               </p>
+              <Link
+                href="/services/web-development"
+                className="inline-flex items-center gap-1.5 mt-5 text-sm font-semibold text-[#5000ff] hover:underline underline-offset-4"
+              >
+                Web design &amp; development
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 5l7 7-7 7" />
+                </svg>
+              </Link>
             </div>
             </FadeIn>
 
@@ -78,6 +88,15 @@ export default function Home() {
               <p className="text-neutral-600 leading-relaxed">
               Need a custom web app, mobile app, or business tool to automate your workflows? I build software solutions that solve real problems. From booking systems and dashboards to full SaaS platforms.
               </p>
+              <Link
+                href="/services/software"
+                className="inline-flex items-center gap-1.5 mt-5 text-sm font-semibold text-[#5000ff] hover:underline underline-offset-4"
+              >
+                Custom software development
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 5l7 7-7 7" />
+                </svg>
+              </Link>
             </div>
             </FadeIn>
 

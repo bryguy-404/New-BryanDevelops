@@ -4,7 +4,7 @@ import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { ArrowRight, Blocks, MonitorSmartphone } from "lucide-react";
+import { ArrowRight, Blocks, Bot, MonitorSmartphone } from "lucide-react";
 
 const navLinks = [
   { label: "Home", href: "/" },
@@ -14,8 +14,9 @@ const navLinks = [
 ];
 
 const serviceLinks = [
-  { label: "Custom Software", href: "/services/software", desc: "Automation, AI & business tools", icon: Blocks },
+  { label: "Custom Software", href: "/services/software", desc: "Apps, dashboards & business tools", icon: Blocks },
   { label: "Web Development", href: "/services/web-development", desc: "Affordable websites on any platform", icon: MonitorSmartphone },
+  { label: "AI Automation", href: "/services/ai-automation", desc: "AI assistants & automated workflows", icon: Bot },
 ];
 
 const desktopLinkClass = (active: boolean) =>
@@ -417,7 +418,7 @@ export default function Navbar({ variant = "dark" }: { variant?: "dark" | "light
 
             <div
               className={`overflow-hidden transition-all duration-300 ${
-                mobileServicesOpen ? "max-h-60 opacity-100" : "max-h-0 opacity-0"
+                mobileServicesOpen ? "max-h-72 opacity-100" : "max-h-0 opacity-0"
               }`}
             >
               <div className="pl-6 py-1 flex flex-col gap-0.5">
@@ -517,7 +518,7 @@ export default function Navbar({ variant = "dark" }: { variant?: "dark" | "light
                 </Link>
               ))}
             </div>
-            <p className="mt-3 text-xs text-neutral-500">Also app development, AI tools, and branding.</p>
+            <p className="mt-3 text-xs text-neutral-500">Also app development and branding.</p>
           </div>
         </div>
 

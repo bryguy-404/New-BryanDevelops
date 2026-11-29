@@ -11,13 +11,15 @@
 
 ## Services
 - [Web Development](https://bryandevelops.com/services/web-development): Professional websites on WordPress, Shopify, Squarespace, Wix, or custom code. Training included.
-- [Custom Software](https://bryandevelops.com/services/software): Workflow automation, AI chatbots, dashboards, and custom platforms.
+- [Custom Software](https://bryandevelops.com/services/software): Workflow automation, dashboards, integrations, and custom platforms.
+- [AI Automation](https://bryandevelops.com/services/ai-automation): AI chat assistants, form and document processing, review replies, and AI connected to existing business software.
 
 ## Pages
 - [Home](https://bryandevelops.com/)
 - [Services](https://bryandevelops.com/services)
 - [Web Development](https://bryandevelops.com/services/web-development)
 - [Custom Software](https://bryandevelops.com/services/software)
+- [AI Automation](https://bryandevelops.com/services/ai-automation)
 - [Projects](https://bryandevelops.com/projects)
 - [About](https://bryandevelops.com/about)
 - [Contact](https://bryandevelops.com/contact)

@@ -4,13 +4,13 @@ import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
   "title": "Website & Software Services | Bryan Develops",
-  "description": "Compare website development and custom software from Bryan Arambula in South Bend. Explore platforms, automation, integrations, and how to start a project.",
+  "description": "Compare website development, custom software, and AI automation from Bryan Arambula in South Bend. Explore platforms, integrations, and how to start a project.",
   "alternates": {
     "canonical": "https://bryandevelops.com/services"
   },
   "openGraph": {
     "title": "Website & Software Services | Bryan Develops",
-    "description": "Compare website development and custom software from Bryan Arambula in South Bend. Explore platforms, automation, integrations, and how to start a project.",
+    "description": "Compare website development, custom software, and AI automation from Bryan Arambula in South Bend. Explore platforms, integrations, and how to start a project.",
     "url": "https://bryandevelops.com/services",
     "type": "website"
   }
@@ -40,6 +40,12 @@ const jsonLd = {
         "position": 2,
         "name": "Custom Software",
         "url": "https://bryandevelops.com/services/software"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "AI Automation",
+        "url": "https://bryandevelops.com/services/ai-automation"
       }
     ]
   }

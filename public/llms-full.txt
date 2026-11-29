@@ -32,6 +32,18 @@ Key offerings:
 - App development (web and mobile)
 - System integrations
 
+### AI Automation & Integration
+AI assistants and automated workflows built around a specific, repeated business task, with a person still in charge of the result. Bryan works with the OpenAI and Anthropic (Claude) APIs and connects AI to the software a business already uses. Projects start with one task, are tested on the client's real examples, and include review steps and a manual fallback.
+
+URL: https://bryandevelops.com/services/ai-automation
+
+Key offerings:
+- AI chat assistants for website chat and text messages
+- Form, PDF, and email processing with flagged exceptions
+- Customer review analysis and drafted replies for approval
+- AI connected to existing tools such as a CRM, scheduling, or email
+- AI consulting on whether a workflow is a good fit for AI
+
 
 ## Process
 Bryan follows a four-step process for every project:
@@ -68,6 +80,7 @@ Bryan also builds and publishes apps, including:
 - Services: https://bryandevelops.com/services
 - Web Development: https://bryandevelops.com/services/web-development
 - Custom Software: https://bryandevelops.com/services/software
+- AI Automation: https://bryandevelops.com/services/ai-automation
 - Projects: https://bryandevelops.com/projects
 - About: https://bryandevelops.com/about
 - Contact: https://bryandevelops.com/contact

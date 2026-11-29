@@ -49,6 +49,7 @@ const solutions = [
       </svg>
     ),
     accent: "emerald",
+    link: { href: "/services/ai-automation", label: "See AI automation" },
   },
   {
     title: "Business Platforms",
@@ -203,6 +204,17 @@ export default function SoftwarePageContent() {
                     </div>
                     <h3 className="text-white text-lg font-bold mb-2">{sol.title}</h3>
                     <p className="text-neutral-400 text-sm leading-relaxed">{sol.description}</p>
+                    {"link" in sol && sol.link && (
+                      <Link
+                        href={sol.link.href}
+                        className="inline-flex items-center gap-1.5 mt-4 text-sm font-semibold text-emerald-400 hover:underline underline-offset-4"
+                      >
+                        {sol.link.label}
+                        <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 5l7 7-7 7" />
+                        </svg>
+                      </Link>
+                    )}
                   </div>
                 </FadeIn>
               );

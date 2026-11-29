@@ -40,6 +40,23 @@ const services = [
       { label: "Discuss your website", href: "/contact" },
     ],
   },
+  {
+    title: "AI Automation",
+    href: "/services/ai-automation",
+    desc: "AI assistants and automated workflows that answer customers, read forms and documents, and work with the software you already use. See examples, a product I built with AI, and how a first project starts.",
+    accent: "purple",
+    icon: (
+      <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
+      </svg>
+    ),
+    highlights: ["AI chat assistants", "Document processing", "Review replies", "Integrations"],
+    details: [
+      { label: "AI examples", href: "/services/ai-automation#examples" },
+      { label: "AI I've built", href: "/services/ai-automation#proof" },
+      { label: "Common questions", href: "/services/ai-automation#faq" },
+    ],
+  },
 ];
 
 const accentMap: Record<string, { bg: string; border: string; text: string; badgeBg: string; badgeText: string }> = {
@@ -90,8 +107,9 @@ export default function ServicesPageContent() {
             <p className="text-neutral-400 text-lg sm:text-xl max-w-2xl leading-relaxed">
               I&apos;m Bryan Arambula, a developer based in South Bend, Indiana, working with
               businesses across Michiana and nationwide. Choose website development
-              for your public site or online store, or custom software for workflows,
-              integrations, and business tools.
+              for your public site or online store, custom software for workflows,
+              integrations, and business tools, or AI automation for assistants and
+              document workflows.
             </p>
           </FadeIn>
         </div>

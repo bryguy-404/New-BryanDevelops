@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 // No form submissions, analytics events, or Search Console mutations.
 const base = new URL(process.argv[2] || 'http://127.0.0.1:4317');
 const canonicalOrigin = 'https://bryandevelops.com';
-const retained = ['/services', '/services/web-development', '/services/software'];
+const retained = ['/services', '/services/web-development', '/services/software', '/services/ai-automation'];
 const cities = ['south-bend', 'fort-wayne', 'warsaw', 'mishawaka', 'laporte', 'goshen', 'niles'];
 const redirects = [
   ...['web-development', 'software'].flatMap(service => cities.map(city => [`/services/${service}/${city}`, `/services/${service}`])),
@@ -73,7 +73,7 @@ for (const [source, destination] of redirects) {
 const { response: sitemapResponse, html: sitemap } = await read('/sitemap.xml');
 assert.equal(sitemapResponse.status, 200);
 const sitemapUrls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => new URL(match[1]));
-assert.equal(sitemapUrls.length, 9, 'canonical sitemap inventory');
+assert.equal(sitemapUrls.length, 10, 'canonical sitemap inventory');
 assert(!sitemap.includes('<lastmod>'), 'no fabricated modification dates');
 for (const url of sitemapUrls) {
   assert.equal(url.origin, canonicalOrigin);
@@ -96,8 +96,8 @@ for (const { path, html } of servicePages) {
     linkCount++;
   }
 }
-for (const path of ['/services/web-development', '/services/software', '/engineering']) assert(linkedTargets.has(path), `${path}: reachable internal link`);
-for (const path of ['/services/software/not-a-real-city', '/services/web-development/not-a-real-city', '/seo-growth-optimization', '/seo-audit-missing-url']) {
+for (const path of ['/services/web-development', '/services/software', '/services/ai-automation', '/engineering']) assert(linkedTargets.has(path), `${path}: reachable internal link`);
+for (const path of ['/services/ai-automation/not-a-real-city', '/services/software/not-a-real-city', '/services/web-development/not-a-real-city', '/seo-growth-optimization', '/seo-audit-missing-url']) {
   assert.equal((await read(path)).response.status, 404, `${path}: honest 404, no broad catch-all`);
 }
 const { html: robots } = await read('/robots.txt');

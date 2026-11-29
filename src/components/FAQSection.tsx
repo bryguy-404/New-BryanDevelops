@@ -25,6 +25,11 @@ const faqs = [
       "Absolutely. I build custom software solutions including SaaS platforms, business dashboards, booking systems, CRM tools, and workflow automation. If you have an idea for a tool that could streamline your business, I can bring it to life.",
   },
   {
+    question: "Do you build AI automation for small businesses?",
+    answer:
+      "Yes. I build AI assistants and automated workflows that answer customers, read forms and documents, and work with the software you already use. Many projects start as a consultation: we look at one workflow and decide whether AI fits, or whether an existing product would do the job.",
+  },
+  {
     question: "Do you work with businesses outside of South Bend?",
     answer:
       "Yes! While I'm based in South Bend, Indiana, I work with businesses across the entire country. Everything is done remotely with regular video calls, screen sharing, and live access to your project. Many of my best clients are located in other states.",

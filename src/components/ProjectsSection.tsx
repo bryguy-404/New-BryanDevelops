@@ -118,6 +118,19 @@ const projects: Project[] = [
     accent: "emerald",
   },
   {
+    title: "Abrajan Tree & Landscaping",
+    logo: "/logos/abrajan-tree-landscaping-icon.svg",
+    description:
+      "Tree care and landscaping website for a Granger business, featuring dedicated service pages, photo and video galleries, and free estimate requests.",
+    tags: ["Web Design", "Development"],
+    url: "https://abrajantreeandcompletelandscape.com/",
+    metrics: [
+      { label: "Region", value: "Michiana" },
+      { label: "Estimates", value: "Free" },
+    ],
+    accent: "emerald",
+  },
+  {
     title: "Ananta Breathwork",
     logo: "/logos/anantabreathwork.png",
     description: "Wellness brand website with booking integration and calming visual identity.",

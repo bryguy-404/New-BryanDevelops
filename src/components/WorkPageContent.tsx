@@ -123,6 +123,20 @@ const projects: Project[] = [
     accent: "emerald",
   },
   {
+    title: "Abrajan Tree & Landscaping",
+    logo: "/logos/abrajan-tree-landscaping.webp",
+    description:
+      "Tree care and landscaping website for a Granger business, featuring dedicated service pages, photo and video galleries, and free estimate requests.",
+    tags: ["Web Design", "Development"],
+    category: ["Websites"],
+    url: "https://abrajantreeandcompletelandscape.com/",
+    metrics: [
+      { label: "Region", value: "Michiana" },
+      { label: "Estimates", value: "Free" },
+    ],
+    accent: "emerald",
+  },
+  {
     title: "Big Rapids Products",
     logo: "/logos/big-rapids-products.png",
     description:

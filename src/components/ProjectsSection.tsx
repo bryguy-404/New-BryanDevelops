@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FadeIn from "./FadeIn";
 
-interface Project {
+export interface Project {
   title: string;
   logo: string | null;
   description: string;
@@ -15,7 +15,7 @@ interface Project {
   accent: "indigo" | "emerald" | "purple" | "amber" | "orange" | "pink";
 }
 
-const projects: Project[] = [
+export const projects: Project[] = [
   {
     title: "Drive & Shine",
     logo: "/logos/driveandshine.png",

@@ -1,7 +1,10 @@
 "use client";
 
 import OperatorDisclosure from "@/components/OperatorDisclosure";
+import Image from "next/image";
 import Link from "next/link";
+import GoogleReviews from "./GoogleReviews";
+import { projects, type Project } from "./ProjectsSection";
 import FloatingDots from "./CursorDots";
 import FadeIn from "./FadeIn";
 
@@ -249,6 +252,18 @@ const processSteps = [
   },
 ];
 
+// Website builds shown on this page, taken from the same list as the homepage so details stay in one place.
+const websiteExamples = [
+  "Drive & Shine",
+  "Abrajan Tree & Landscaping",
+  "Flores Landscaping",
+  "Wyckoff Consulting",
+  "Friendship Roofing",
+  "United Way of St. Joseph County",
+]
+  .map((title) => projects.find((project) => project.title === title))
+  .filter((project): project is Project => project !== undefined);
+
 const estimateGuide = [
   {
     title: "What shapes your quote",
@@ -436,6 +451,88 @@ export default function WebDevPageContent() {
           </div>
         </div>
       </section>
+
+      {/* ========== PROJECT EXAMPLES ========== */}
+      <section id="examples" className="relative py-24 sm:py-32 bg-neutral-950 scroll-mt-24">
+        <div className="max-w-7xl mx-auto px-6 lg:px-12">
+          <FadeIn>
+            <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-14">
+              <div>
+                <p className="text-[#a594ff] text-sm font-semibold tracking-widest uppercase mb-3">Recent Work</p>
+                <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white tracking-tight mb-4">
+                  Websites I&apos;ve Built
+                </h2>
+                <p className="text-neutral-400 text-lg max-w-2xl">
+                  A few of the sites I&apos;ve designed and built for businesses in South Bend and beyond. Each one is live, so you can click through and see the work.
+                </p>
+              </div>
+              <Link
+                href="/projects"
+                className="shrink-0 self-start sm:self-auto inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-white/15 text-white text-sm font-medium hover:bg-white/10 transition-all"
+              >
+                See all projects
+                <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </Link>
+            </div>
+          </FadeIn>
+
+          <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {websiteExamples.map((project, i) => (
+              <li key={project.title}>
+                <FadeIn delay={(i % 3) * 100} className="h-full">
+                  <a
+                    href={project.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="card-dark group flex flex-col h-full p-6"
+                  >
+                    <div className="flex items-center gap-4 mb-5">
+                      <div className="w-14 h-14 shrink-0 rounded-xl bg-white/[0.06] border border-white/10 overflow-hidden flex items-center justify-center">
+                        {project.logo && (
+                          <Image src={project.logo} alt="" width={44} height={44} className="object-contain" />
+                        )}
+                      </div>
+                      <div className="min-w-0">
+                        <h3 className="text-white text-lg font-bold leading-snug">{project.title}</h3>
+                        <p className="tag-line mt-1 text-[11px] font-medium text-neutral-400">
+                          {project.tags.map((tag) => (
+                            <span key={tag}>{tag}</span>
+                          ))}
+                        </p>
+                      </div>
+                    </div>
+
+                    <p className="text-neutral-400 text-sm leading-relaxed flex-1">{project.description}</p>
+
+                    <div className="flex items-end gap-6 mt-6 pt-4 border-t border-white/[0.08]">
+                      {project.metrics.map((metric) => (
+                        <div key={metric.label}>
+                          <p className="text-base font-bold text-white">{metric.value}</p>
+                          <p className="text-neutral-500 text-[10px] tracking-wide uppercase">{metric.label}</p>
+                        </div>
+                      ))}
+                      <span className="ml-auto inline-flex items-center gap-1 text-xs font-semibold text-[#a594ff]">
+                        Visit site
+                        <svg
+                          className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                          fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"
+                        >
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M7 17L17 7M17 7H7M17 7v10" />
+                        </svg>
+                        <span className="sr-only"> (opens in a new tab)</span>
+                      </span>
+                    </div>
+                  </a>
+                </FadeIn>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <GoogleReviews />
 
       {/* ========== I TEACH YOU HOW TO RUN IT ========== */}
       <section className="relative py-24 sm:py-32 overflow-hidden">

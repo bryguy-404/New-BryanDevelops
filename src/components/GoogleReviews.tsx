@@ -9,15 +9,13 @@ type ReviewsResponse = { reviews: GoogleReview[]; attributions: Attribution[] };
 const columnsByCount: Record<number, string> = {
   1: "max-w-xl mx-auto",
   2: "sm:grid-cols-2 max-w-4xl mx-auto",
-  3: "md:grid-cols-3",
-  4: "sm:grid-cols-2 max-w-5xl mx-auto",
 };
 
-function Stars({ rating }: { rating: number }) {
+function Stars({ rating, size = "w-4 h-4" }: { rating: number; size?: string }) {
   return (
     <p className="flex gap-0.5 text-[#fbbc04]" role="img" aria-label={`${rating} out of 5 stars`}>
       {Array.from({ length: 5 }, (_, i) => (
-        <svg key={i} className={`w-4 h-4 ${i < rating ? "" : "opacity-25"}`} viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+        <svg key={i} className={`${size} ${i < rating ? "" : "opacity-25"}`} viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
           <path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8L10 1.5z" />
         </svg>
       ))}
@@ -25,73 +23,110 @@ function Stars({ rating }: { rating: number }) {
   );
 }
 
-function ReviewCard({ review }: { review: GoogleReview }) {
-  const textId = useId();
-  const [expanded, setExpanded] = useState(false);
-  // Long reviews are shortened so one of them doesn't stretch the whole row; the full text stays on the page.
-  const isLong = review.text.length > 280;
-  const name = review.authorUrl ? (
-    <a href={review.authorUrl} target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4">
-      {review.authorName}
-    </a>
+function Avatar({ review, size = "w-10 h-10" }: { review: GoogleReview; size?: string }) {
+  return review.authorPhotoUrl ? (
+    // eslint-disable-next-line @next/next/no-img-element -- Google-hosted avatar; must not be copied or re-served
+    <img src={review.authorPhotoUrl} alt="" loading="lazy" referrerPolicy="no-referrer" className={`${size} rounded-full shrink-0`} />
   ) : (
-    review.authorName
+    <span className={`${size} rounded-full shrink-0 bg-neutral-800 text-white text-sm font-semibold flex items-center justify-center`} aria-hidden="true">
+      {review.authorName.charAt(0).toUpperCase()}
+    </span>
   );
+}
 
+function Byline({ review, dark = false }: { review: GoogleReview; dark?: boolean }) {
   return (
-    <figure className="card-light p-7 h-full flex flex-col">
-      <Stars rating={review.rating} />
-      <blockquote
-        id={textId}
-        className={`mt-4 text-neutral-700 leading-relaxed whitespace-pre-line ${isLong && !expanded ? "line-clamp-6" : ""}`}
-      >
-        {review.text}
+    <span className="min-w-0 text-xs">
+      <span className={`block text-sm font-semibold truncate ${dark ? "text-white" : "text-neutral-900"}`}>
+        {review.authorUrl ? (
+          <a href={review.authorUrl} target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4">
+            {review.authorName}
+          </a>
+        ) : (
+          review.authorName
+        )}
+      </span>
+      <span className={`tag-line ${dark ? "text-neutral-400" : "text-neutral-500"}`}>
+        {review.relativeTime && <span>{review.relativeTime}</span>}
+        {review.reviewUrl && (
+          <a
+            href={review.reviewUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`font-semibold hover:underline underline-offset-4 ${dark ? "text-[#a594ff]" : "text-[#5000ff]"}`}
+          >
+            View on Google<span className="sr-only">: review by {review.authorName}</span>
+          </a>
+        )}
+      </span>
+    </span>
+  );
+}
+
+/** Review text, shortened when long so one review doesn't stretch the layout; the full text stays on the page. */
+function ReviewText({ text, clamp, className, dark = false }: { text: string; clamp: string; className: string; dark?: boolean }) {
+  const id = useId();
+  const [expanded, setExpanded] = useState(false);
+  const isLong = text.length > 240;
+  return (
+    <>
+      <blockquote id={id} className={`whitespace-pre-line ${className} ${isLong && !expanded ? clamp : ""}`}>
+        {text}
       </blockquote>
       {isLong && (
         <button
           type="button"
           onClick={() => setExpanded(!expanded)}
           aria-expanded={expanded}
-          aria-controls={textId}
-          className="mt-2 self-start text-sm font-semibold text-[#5000ff] hover:underline underline-offset-4"
+          aria-controls={id}
+          className={`mt-2 self-start text-sm font-semibold hover:underline underline-offset-4 ${dark ? "text-[#a594ff]" : "text-[#5000ff]"}`}
         >
           {expanded ? "Show less" : "Read more"}
         </button>
       )}
+    </>
+  );
+}
+
+/** The newest review, large on a dark card. */
+function FeaturedReview({ review }: { review: GoogleReview }) {
+  return (
+    <figure className="card-dark h-full p-8 sm:p-10 flex flex-col">
+      <Stars rating={review.rating} size="w-5 h-5" />
+      <ReviewText text={review.text} clamp="line-clamp-[9]" dark className="mt-6 text-white text-lg sm:text-xl leading-relaxed" />
+      <div className="flex-1 min-h-8" aria-hidden="true" />
+      <figcaption className="pt-6 border-t border-white/10 flex items-center gap-3">
+        <Avatar review={review} size="w-12 h-12" />
+        <Byline review={review} dark />
+      </figcaption>
+    </figure>
+  );
+}
+
+function CompactReview({ review }: { review: GoogleReview }) {
+  return (
+    <figure className="card-light p-6 h-full flex flex-col">
+      <figcaption className="flex items-center gap-3">
+        <Avatar review={review} />
+        <Byline review={review} />
+        <span className="ml-auto self-start">
+          <Stars rating={review.rating} size="w-3.5 h-3.5" />
+        </span>
+      </figcaption>
+      <ReviewText text={review.text} clamp="line-clamp-3" className="mt-4 text-neutral-700 text-sm leading-relaxed" />
+    </figure>
+  );
+}
+
+function ReviewCard({ review }: { review: GoogleReview }) {
+  return (
+    <figure className="card-light p-7 h-full flex flex-col">
+      <Stars rating={review.rating} />
+      <ReviewText text={review.text} clamp="line-clamp-6" className="mt-4 text-neutral-700 leading-relaxed" />
       <div className="flex-1 min-h-6" aria-hidden="true" />
       <figcaption className="pt-5 border-t border-neutral-200/80 flex items-center gap-3">
-        {review.authorPhotoUrl ? (
-          // eslint-disable-next-line @next/next/no-img-element -- Google-hosted avatar; must not be copied or re-served
-          <img
-            src={review.authorPhotoUrl}
-            alt=""
-            width={40}
-            height={40}
-            loading="lazy"
-            referrerPolicy="no-referrer"
-            className="w-10 h-10 rounded-full shrink-0"
-          />
-        ) : (
-          <span className="w-10 h-10 rounded-full shrink-0 bg-neutral-900 text-white text-sm font-semibold flex items-center justify-center" aria-hidden="true">
-            {review.authorName.charAt(0).toUpperCase()}
-          </span>
-        )}
-        <span className="min-w-0 text-xs">
-          <span className="block text-neutral-900 text-sm font-semibold truncate">{name}</span>
-          <span className="tag-line text-neutral-500">
-            {review.relativeTime && <span>{review.relativeTime}</span>}
-            {review.reviewUrl && (
-              <a
-                href={review.reviewUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-semibold text-[#5000ff] hover:underline underline-offset-4"
-              >
-                View on Google<span className="sr-only">: review by {review.authorName}</span>
-              </a>
-            )}
-          </span>
-        </span>
+        <Avatar review={review} />
+        <Byline review={review} />
       </figcaption>
     </figure>
   );
@@ -147,18 +182,19 @@ export default function GoogleReviews() {
 
   const { reviews, attributions } = data;
   const grid = columnsByCount[reviews.length];
+  const [lead, ...rest] = reviews;
 
   return (
     <section id="reviews" className="relative py-24 sm:py-32 bg-white border-t border-neutral-200/70">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
-        <div className="text-center mb-14">
+        <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-12">
+          <div>
+            <h2 className="text-4xl md:text-5xl font-bold text-neutral-900 tracking-tight mb-3">What clients say.</h2>
+            <p className="text-lg text-neutral-600">Reviews left on Google by businesses I&apos;ve worked with.</p>
+          </div>
           {/* Official wordmark, unmodified */}
           {/* eslint-disable-next-line @next/next/no-img-element -- small static brand mark */}
-          <img src="/google-wordmark.png" alt="Google" width={92} height={30} loading="lazy" className="mx-auto mb-5" />
-          <h2 className="text-4xl md:text-5xl font-bold text-neutral-900 tracking-tight mb-4">What clients say.</h2>
-          <p className="text-lg text-neutral-600 max-w-2xl mx-auto">
-            Reviews left on Google by businesses I&apos;ve worked with.
-          </p>
+          <img src="/google-wordmark.png" alt="Google" width={92} height={30} loading="lazy" className="shrink-0" />
         </div>
 
         {grid ? (
@@ -170,14 +206,19 @@ export default function GoogleReviews() {
             ))}
           </ul>
         ) : (
-          // Five or more would leave an uneven grid, so they sit in one swipeable row instead.
-          <ul className="flex gap-6 overflow-x-auto snap-x snap-mandatory pb-4 -mx-6 px-6 lg:-mx-12 lg:px-12" tabIndex={0} aria-label="Google reviews">
-            {reviews.map((review, i) => (
-              <li key={review.reviewUrl ?? i} className="snap-start shrink-0 w-[19rem] sm:w-[22rem]">
-                <ReviewCard review={review} />
-              </li>
-            ))}
-          </ul>
+          // Three or more: the newest review leads, the rest sit beside it.
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-6">
+            <div className="lg:col-span-3">
+              <FeaturedReview review={lead} />
+            </div>
+            <ul className="lg:col-span-2 grid grid-cols-1 gap-6">
+              {rest.map((review, i) => (
+                <li key={review.reviewUrl ?? i}>
+                  <CompactReview review={review} />
+                </li>
+              ))}
+            </ul>
+          </div>
         )}
 
         <div className="mt-10 text-center">

@@ -249,6 +249,26 @@ const processSteps = [
   },
 ];
 
+const estimateGuide = [
+  {
+    title: "What shapes your quote",
+    items: [
+      "How many pages the site needs",
+      "How much custom design is involved",
+      "An online store, booking or other integrations",
+      "The platform it's built on",
+    ],
+  },
+  {
+    title: "What continues after launch",
+    items: [
+      "Your domain name and hosting",
+      "Any subscription your platform charges, such as Shopify, Squarespace or Wix",
+      "An optional maintenance plan if you want me to handle updates",
+    ],
+  },
+];
+
 export default function WebDevPageContent() {
   return (
     <main className="relative overflow-hidden">
@@ -546,6 +566,25 @@ export default function WebDevPageContent() {
               </div>
             </div>
           </FadeIn>
+
+          {/* What a quote is based on, and what continues after launch */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mt-5">
+            {estimateGuide.map((group, i) => (
+              <FadeIn key={group.title} delay={i * 100}>
+                <div className="p-7 rounded-2xl bg-white border border-neutral-200/80 shadow-sm h-full">
+                  <h3 className="text-neutral-900 text-lg font-bold mb-4">{group.title}</h3>
+                  <ul className="flex flex-col gap-2.5">
+                    {group.items.map((item) => (
+                      <li key={item} className="flex items-start gap-2.5 text-neutral-600 text-sm leading-relaxed">
+                        <span className="mt-2 w-1.5 h-1.5 rounded-full bg-indigo-500 shrink-0" aria-hidden="true" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
         </div>
       </section>
 

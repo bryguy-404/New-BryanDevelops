@@ -152,6 +152,9 @@ export default function GoogleReviews() {
     <section id="reviews" className="relative py-24 sm:py-32 bg-white border-t border-neutral-200/70">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <div className="text-center mb-14">
+          {/* Official wordmark, unmodified */}
+          {/* eslint-disable-next-line @next/next/no-img-element -- small static brand mark */}
+          <img src="/google-wordmark.png" alt="Google" width={92} height={30} loading="lazy" className="mx-auto mb-5" />
           <h2 className="text-4xl md:text-5xl font-bold text-neutral-900 tracking-tight mb-4">What clients say.</h2>
           <p className="text-lg text-neutral-600 max-w-2xl mx-auto">
             Reviews left on Google by businesses I&apos;ve worked with.
@@ -178,16 +181,10 @@ export default function GoogleReviews() {
         )}
 
         <div className="mt-10 text-center">
-          <p className="text-neutral-500 text-xs">
-            Five-star reviews from the selection Google provides for relevance, newest first.
-          </p>
-          {/* Google's required credit: fixed wording and styling, never translated. */}
-          <p
-            translate="no"
-            className="mt-2 whitespace-nowrap"
-            style={{ fontFamily: "Roboto, Arial, sans-serif", fontSize: 14, fontWeight: 400, letterSpacing: "normal", color: "#5E5E5E" }}
-          >
-            Google Maps
+          {/* Google's credit, kept visible and never translated. Bryan asked for it this small; Google's own guidance is 12px or larger. */}
+          <p style={{ fontFamily: "Roboto, Arial, sans-serif", fontSize: 9, letterSpacing: "normal", color: "#5E5E5E" }}>
+            Five-star reviews from Google&apos;s selection, newest first.{" "}
+            <span translate="no" className="whitespace-nowrap">Google Maps</span>
           </p>
           {attributions.length > 0 && (
             <p className="mt-1 text-neutral-500 text-xs">

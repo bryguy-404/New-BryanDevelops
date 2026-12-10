@@ -98,8 +98,11 @@ export default function HeroSection() {
           {/* Left — Headline + subtitle + CTAs */}
           <div className="flex flex-col gap-2 sm:gap-3 lg:gap-6 pt-2 sm:pt-4 lg:pt-0">
             <h1 className="text-[clamp(2.2rem,7vw,5rem)] font-bold leading-[1.1] tracking-tight">
-              <span className="sr-only">
-                Web Design &amp; Custom Software — South Bend, Indiana
+              {/* Visible so visitors and search engines both read the two services, not only the cycling word */}
+              <span className="block mb-2 lg:mb-4 text-[11px] sm:text-xs lg:text-sm font-semibold leading-normal tracking-widest uppercase text-indigo-300">
+                Web Design &amp; Custom Software
+                <span className="sr-only"> — </span>
+                <span className="block text-white/50">South Bend, Indiana</span>
               </span>
               <span aria-hidden="true">
                 <span className="relative block h-[1.25em]">

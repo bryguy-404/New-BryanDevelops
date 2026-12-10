@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "Is your web design service affordable?",
     answer:
-      "Yes, I'm affordable and work with all kinds of budgets. Every project is different, so we'll discuss your needs and find a solution that fits you. I offer free consultations so we can explore what's possible. No strings attached.",
+      "Yes. I work with all kinds of budgets, and every quote is a flat rate with a clear scope agreed before work begins. The price depends mainly on how many pages you need, how much custom design is involved, whether you need an online store, booking or other integrations, and which platform the site is built on. After launch, the ongoing costs are your domain and hosting, any subscription your platform charges (Shopify, Squarespace and Wix bill monthly), and an optional maintenance plan if you want me to handle updates. The first consultation is free, no strings attached.",
   },
   {
     question: "How long does it take to build a website?",
@@ -114,7 +114,7 @@ export default function FAQSection() {
 
                 <div
                   className={`overflow-hidden transition-all duration-300 ${
-                    openIndex === i ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
+                    openIndex === i ? "max-h-[40rem] opacity-100" : "max-h-0 opacity-0"
                   }`}
                 >
                   <p className="px-6 pb-5 text-neutral-500 leading-relaxed">

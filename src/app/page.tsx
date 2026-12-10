@@ -6,6 +6,7 @@ import ProjectsSection from "@/components/ProjectsSection";
 import Navbar from "@/components/Navbar";
 import FadeIn from "@/components/FadeIn";
 import FAQSection from "@/components/FAQSection";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const processSteps = [
   {
@@ -166,6 +167,8 @@ export default function Home() {
         ========================================================
       */}
       <ProjectsSection />
+
+      <GoogleReviews />
 
       <FAQSection />
 

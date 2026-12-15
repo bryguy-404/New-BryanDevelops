@@ -44,6 +44,19 @@ Key offerings:
 - AI connected to existing tools such as a CRM, scheduling, or email
 - AI consulting on whether a workflow is a good fit for AI
 
+### SEO Services
+Search engine optimization to help businesses get found on Google by the people searching for what they offer. The work is month-to-month with no long contract, and every month the client gets a plain-English report of what changed, what is working, and what comes next. Bryan also built SimplSEO, his own SEO software.
+
+URL: https://bryandevelops.com/services/seo
+
+Key offerings:
+- Keyword research and strategy
+- On-page optimization (titles, headings, content, images)
+- Local SEO and Google Business Profile optimization
+- Technical SEO (speed, mobile, structured data)
+- Content strategy
+- Monthly reporting in plain English
+
 
 ## Process
 Bryan follows a four-step process for every project:
@@ -75,6 +88,7 @@ Bryan also builds and publishes apps, including:
 - Web Development: https://bryandevelops.com/services/web-development
 - Custom Software: https://bryandevelops.com/services/software
 - AI Automation: https://bryandevelops.com/services/ai-automation
+- SEO Services: https://bryandevelops.com/services/seo
 - Projects: https://bryandevelops.com/projects
 - About: https://bryandevelops.com/about
 - Contact: https://bryandevelops.com/contact

@@ -58,6 +58,7 @@ const jsonLd = {
     "Custom Software Development",
     "Web Development",
     "AI Automation",
+    "Search Engine Optimization",
     "Branding",
   ],
   priceRange: "$$",

@@ -9,7 +9,7 @@ const consolidatedCities = [
 const nextConfig: NextConfig = {
   async redirects() {
     return [
-      ...["web-development", "software"].flatMap((service) =>
+      ...["web-development", "software", "seo"].flatMap((service) =>
         consolidatedCities.map((city) => ({
           source: `/services/${service}/${city}`,
           destination: `/services/${service}`,

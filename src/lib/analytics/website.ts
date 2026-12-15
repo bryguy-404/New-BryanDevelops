@@ -15,6 +15,7 @@ const PAGE_TITLES: Record<string, string> = {
   "/services": "Services | Bryan Develops",
   "/services/software": "Custom Software | Bryan Develops",
   "/services/ai-automation": "AI Automation | Bryan Develops",
+  "/services/seo": "SEO Services | Bryan Develops",
   "/services/web-development": "Web Development | Bryan Develops",
   "/privacy": "Privacy | Bryan Develops",
 };

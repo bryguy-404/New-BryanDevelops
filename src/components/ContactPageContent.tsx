@@ -9,6 +9,7 @@ import ContactTurnstile from "./ContactTurnstile";
 const services = [
   "Web Design",
   "Custom Software",
+  "SEO",
   "Branding",
   "Technical Support",
   "Other",

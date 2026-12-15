@@ -1,6 +1,6 @@
 # Bryan Develops
 
-> Freelance web developer and software engineer based in South Bend, Indiana. I help small businesses and startups build websites and custom software.
+> Freelance web developer and software engineer based in South Bend, Indiana. I help small businesses and startups build websites and custom software, and improve their SEO.
 
 ## About
 - Name: Bryan Arambula
@@ -13,6 +13,7 @@
 - [Web Development](https://bryandevelops.com/services/web-development): Professional websites on WordPress, Shopify, Squarespace, Wix, or custom code. Training included.
 - [Custom Software](https://bryandevelops.com/services/software): Workflow automation, dashboards, integrations, and custom platforms.
 - [AI Automation](https://bryandevelops.com/services/ai-automation): AI chat assistants, form and document processing, review replies, and AI connected to existing business software.
+- [SEO Services](https://bryandevelops.com/services/seo): Keyword research, on-page optimization, local SEO, and monthly reporting in plain English.
 
 ## Pages
 - [Home](https://bryandevelops.com/)
@@ -20,6 +21,7 @@
 - [Web Development](https://bryandevelops.com/services/web-development)
 - [Custom Software](https://bryandevelops.com/services/software)
 - [AI Automation](https://bryandevelops.com/services/ai-automation)
+- [SEO Services](https://bryandevelops.com/services/seo)
 - [Projects](https://bryandevelops.com/projects)
 - [About](https://bryandevelops.com/about)
 - [Contact](https://bryandevelops.com/contact)

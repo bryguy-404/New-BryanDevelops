@@ -312,6 +312,25 @@ export default function AboutPageContent() {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                   </svg>
                 </Link>
+                <p className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-neutral-200 pt-5 text-sm">
+                  <span className="text-neutral-500">Find me on</span>
+                  <a
+                    href="https://github.com/bryguy-404"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-neutral-900 underline underline-offset-4 hover:text-indigo-600 transition-colors"
+                  >
+                    GitHub
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/in/bryan-arambula-823a86191/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-neutral-900 underline underline-offset-4 hover:text-indigo-600 transition-colors"
+                  >
+                    LinkedIn
+                  </a>
+                </p>
               </div>
             </FadeIn>
 
@@ -334,7 +353,7 @@ export default function AboutPageContent() {
                   On the floor at a GitHub developer conference
                 </figcaption>
               </figure>
-              <div className="card-dark relative z-10 mt-5 overflow-hidden lg:-mt-36 lg:-ml-10 lg:w-[22rem] lg:shadow-[0_24px_60px_rgba(0,0,0,0.35)]">
+              <div className="card-dark relative z-10 mt-5 overflow-hidden lg:-mt-36 lg:-ml-12 lg:w-[21rem] lg:shadow-[0_24px_60px_rgba(0,0,0,0.35)]">
                 <h3 className="sr-only">Things I Nerd Out About</h3>
                 <div className="window-bar px-4 py-3">
                   <span className="window-dots" aria-hidden="true"><i /><i /><i /></span>

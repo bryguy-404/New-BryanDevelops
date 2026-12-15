@@ -31,6 +31,7 @@ const jsonLd = {
   sameAs: [
     "https://bryandevelops.com",
     "https://www.linkedin.com/in/bryan-arambula-823a86191/",
+    "https://github.com/bryguy-404",
   ],
   address: {
     "@type": "PostalAddress",

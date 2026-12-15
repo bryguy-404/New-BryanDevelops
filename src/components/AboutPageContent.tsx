@@ -278,8 +278,8 @@ export default function AboutPageContent() {
         <div className="absolute bottom-0 left-1/3 w-[25rem] h-[25rem] bg-purple-100/30 rounded-full filter blur-[120px] pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-            <FadeIn>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <FadeIn className="lg:col-span-5">
               <div>
                 <p className="text-indigo-600 text-sm font-semibold tracking-widest uppercase mb-3">
                   Beyond the Code
@@ -315,8 +315,26 @@ export default function AboutPageContent() {
               </div>
             </FadeIn>
 
-            <FadeIn delay={200}>
-              <div className="card-dark overflow-hidden">
+            {/* Two overlapping windows: the photo behind, the code in front. */}
+            <FadeIn delay={200} className="lg:col-span-7">
+              <figure className="card-dark overflow-hidden">
+                <div className="window-bar px-4 py-3">
+                  <span className="window-dots" aria-hidden="true"><i /><i /><i /></span>
+                  <span className="font-code text-xs">conference-floor.jpg</span>
+                </div>
+                <Image
+                  src="/about-conference.webp"
+                  alt="Bryan Arambula standing inside a large GitHub logo arch on a developer conference floor"
+                  width={1600}
+                  height={1200}
+                  sizes="(min-width: 1024px) 680px, 92vw"
+                  className="block w-full h-auto"
+                />
+                <figcaption className="border-t border-white/[0.07] px-5 py-3 text-xs text-neutral-400 lg:text-right">
+                  On the floor at a GitHub developer conference
+                </figcaption>
+              </figure>
+              <div className="card-dark relative z-10 mt-5 overflow-hidden lg:-mt-36 lg:-ml-10 lg:w-[22rem] lg:shadow-[0_24px_60px_rgba(0,0,0,0.35)]">
                 <h3 className="sr-only">Things I Nerd Out About</h3>
                 <div className="window-bar px-4 py-3">
                   <span className="window-dots" aria-hidden="true"><i /><i /><i /></span>

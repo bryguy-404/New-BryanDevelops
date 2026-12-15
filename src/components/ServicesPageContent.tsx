@@ -57,6 +57,23 @@ const services = [
       { label: "Common questions", href: "/services/ai-automation#faq" },
     ],
   },
+  {
+    title: "SEO Services",
+    href: "/services/seo",
+    desc: "Get found on Google by the people searching for what you offer. Keyword research, on-page optimization, local SEO, and ongoing strategy to grow your organic traffic.",
+    accent: "indigo",
+    icon: (
+      <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+      </svg>
+    ),
+    highlights: ["Local SEO", "Keyword research", "Google rankings", "Traffic growth"],
+    details: [
+      { label: "What SEO is", href: "/services/seo#what-is-seo" },
+      { label: "Local SEO", href: "/services/seo#local-seo" },
+      { label: "Common questions", href: "/services/seo#faq" },
+    ],
+  },
 ];
 
 const accentMap: Record<string, { bg: string; border: string; text: string; badgeBg: string; badgeText: string }> = {
@@ -108,8 +125,8 @@ export default function ServicesPageContent() {
               I&apos;m Bryan Arambula, a developer based in South Bend, Indiana, working with
               businesses across Michiana and nationwide. Choose website development
               for your public site or online store, custom software for workflows,
-              integrations, and business tools, or AI automation for assistants and
-              document workflows.
+              integrations, and business tools, AI automation for assistants and
+              document workflows, or SEO to get found on Google.
             </p>
           </FadeIn>
         </div>

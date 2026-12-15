@@ -30,6 +30,14 @@ remaining copy and the absence of a declared canonical are unchanged. The
 homepage's Web Design and App & Software cards gained links to the two service
 pages; the homepage title, heading and copy are otherwise unchanged.
 
+### December 14, 2026 scope decision
+
+Bryan approved bringing the SEO service back as a single page,
+`/services/seo`, written in plain English and targeting South Bend and
+Michiana. The seven former city SEO URLs redirect to it with a permanent 308,
+the same way the website and software city pages consolidate; no city SEO pages
+are restored. The sitemap now lists eleven pages.
+
 ## URL map
 
 Paths use the apex HTTPS domain. **Keep** preserves the existing page; **Improve**

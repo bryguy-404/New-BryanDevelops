@@ -4,7 +4,7 @@ import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { ArrowRight, Blocks, Bot, MonitorSmartphone } from "lucide-react";
+import { ArrowRight, Blocks, Bot, MonitorSmartphone, Search } from "lucide-react";
 
 const navLinks = [
   { label: "Home", href: "/" },
@@ -17,6 +17,7 @@ const serviceLinks = [
   { label: "Custom Software", href: "/services/software", desc: "Apps, dashboards & business tools", icon: Blocks },
   { label: "Web Development", href: "/services/web-development", desc: "Affordable websites on any platform", icon: MonitorSmartphone },
   { label: "AI Automation", href: "/services/ai-automation", desc: "AI assistants & automated workflows", icon: Bot },
+  { label: "SEO Services", href: "/services/seo", desc: "Get found on Google & grow traffic", icon: Search },
 ];
 
 const desktopLinkClass = (active: boolean) =>

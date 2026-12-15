@@ -121,7 +121,7 @@ export const projects: Project[] = [
     title: "Abrajan Tree & Landscaping",
     logo: "/logos/abrajan-tree-landscaping-icon.svg",
     description:
-      "Tree care and landscaping website for a Granger business, featuring dedicated service pages, photo and video galleries, and free estimate requests.",
+      "Tree care and landscaping website for a business serving Granger, featuring dedicated service pages, photo and video galleries, and free estimate requests.",
     tags: ["Web Design", "Development"],
     url: "https://abrajantreeandcompletelandscape.com/",
     metrics: [

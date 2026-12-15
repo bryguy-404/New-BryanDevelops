@@ -157,8 +157,8 @@ export default function AiAutomationPageContent() {
               <p className="text-neutral-400 text-lg sm:text-xl max-w-2xl mb-8 leading-relaxed">
                 I&apos;m Bryan Arambula, a developer based in South Bend. I build AI assistants
                 and automated workflows that answer customers, read forms and documents, and
-                work with the software you already use, for businesses in Michiana and across
-                the country.
+                work with the software you already use, for businesses in Granger, across
+                Michiana, and around the country.
               </p>
               <div className="flex flex-wrap gap-3">
                 <Link href="/contact" className="header-cta is-large">

@@ -251,7 +251,7 @@ export default function SoftwarePageContent() {
           </div>
           <FadeIn>
             <p className="text-neutral-400 leading-relaxed mt-10 max-w-3xl">
-              I&apos;m based in South Bend and work with businesses in Michiana and nationwide.
+              I&apos;m based in South Bend and work with businesses in Granger, across Michiana, and nationwide.
               Teams in Mishawaka, Goshen, LaPorte, Niles, Warsaw, and Fort Wayne can use the same
               project process. The scope depends on the workflow and systems involved.
             </p>

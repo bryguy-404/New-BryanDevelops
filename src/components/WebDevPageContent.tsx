@@ -332,7 +332,7 @@ export default function WebDevPageContent() {
 
           <FadeIn delay={200}>
             <p className="mt-12 text-neutral-400 text-sm">
-              Based in South Bend, Indiana. Serving businesses locally and nationwide.
+              Based in South Bend, Indiana. Serving businesses in Granger, Mishawaka, across Michiana, and nationwide.
             </p>
           </FadeIn>
         </div>

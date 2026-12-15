@@ -68,10 +68,11 @@ const jsonLd = {
     addressRegion: "IN",
     addressCountry: "US",
   },
-  // The business's own profiles elsewhere: Google listing, Clutch, Facebook, Instagram.
+  // The business's own profiles elsewhere: Google listing, Clutch, LinkedIn, Facebook, Instagram.
   sameAs: [
     "https://www.google.com/maps?cid=6601475118070880466",
     "https://clutch.co/profile/bryan-develops",
+    "https://www.linkedin.com/company/bryandevelops/",
     "https://www.facebook.com/BryanDevelops/",
     "https://www.instagram.com/vinda_lavida/",
   ],

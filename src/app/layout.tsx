@@ -43,7 +43,7 @@ const jsonLd = {
   url: "https://bryandevelops.com",
   description:
     "Website design, custom software development, and AI automation for businesses in South Bend and nationwide.",
-  telephone: "+1-574-323-6945",
+  telephone: "+1-574-213-6520",
   // Towns match the service area on the Google Business Profile.
   areaServed: [
     ...["South Bend", "Mishawaka", "Granger", "Elkhart", "Goshen"].map((name) => ({

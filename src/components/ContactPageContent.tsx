@@ -16,7 +16,7 @@ const services = [
 ];
 
 const contactRows = [
-  { label: "Phone", value: "(574) 323-6945", href: "tel:+15743236945" },
+  { label: "Phone", value: "(574) 213-6520", href: "tel:+15742136520" },
   { label: "Email", value: "bryan@bryandevelops.com", href: "mailto:bryan@bryandevelops.com" },
   { label: "Location", value: "South Bend, Indiana", href: "" },
 ];
